@@ -1,0 +1,293 @@
+City,Locality,Total,No_Website,Avg_Rating,High_Opportunity,No_Website_Pct
+Chaibasa,Market Area,9,9,4.01,9,100.0
+Deoghar,MG Road,10,9,3.96,9,90.0
+Khunti,Upper Bazar,10,9,4.18,9,90.0
+Medininagar,Civil Lines,11,9,4.05,9,81.8
+Medininagar,MG Road,11,9,4.13,9,81.8
+Hazaribagh,Kanke,12,9,4.11,9,75.0
+Dumka,Kokar,9,8,4.19,8,88.9
+Latehar,Sakchi,9,8,4.03,8,88.9
+Hazaribagh,MG Road,10,8,4.04,8,80.0
+Dumka,Upper Bazar,7,7,3.97,7,100.0
+Latehar,Market Area,7,7,4.03,7,100.0
+Giridih,Bistupur,8,7,4.31,7,87.5
+Koderma,Upper Bazar,8,7,4.15,7,87.5
+Pakur,Civil Lines,8,7,4.01,7,87.5
+Pakur,Station Road,8,7,3.96,7,87.5
+Latehar,Station Road,9,7,4.22,7,77.8
+Simdega,Station Road,9,7,4.12,7,77.8
+Dumka,Market Area,10,7,4.2,7,70.0
+Koderma,Kanke,10,7,4.3,7,70.0
+Pakur,Main Road,11,7,4.29,7,63.6
+Deoghar,Main Road,6,6,3.88,6,100.0
+Godda,MG Road,6,6,3.92,6,100.0
+Pakur,Adityapur,6,6,4.0,6,100.0
+Pakur,Upper Bazar,6,6,4.1,6,100.0
+Chatra,Sakchi,7,6,3.96,6,85.7
+Dumka,Kanke,7,6,4.1,6,85.7
+Deoghar,Market Area,8,6,4.35,6,75.0
+Hazaribagh,Civil Lines,8,6,4.06,6,75.0
+Deoghar,Station Road,9,6,4.13,6,66.7
+Jamshedpur,Bus Stand,9,6,4.21,6,66.7
+Chaibasa,MG Road,10,6,4.24,6,60.0
+Dumka,Civil Lines,10,6,4.33,6,60.0
+Godda,Sakchi,10,6,4.25,6,60.0
+Dumka,Sakchi,11,6,4.36,6,54.5
+Godda,Adityapur,5,5,4.04,5,100.0
+Godda,Bistupur,5,5,4.0,5,100.0
+Gumla,Harmu,5,5,3.94,5,100.0
+Koderma,Lower Bazar,5,5,3.92,5,100.0
+Bokaro,Harmu,6,5,4.27,5,83.3
+Chaibasa,Civil Lines,6,5,4.17,5,83.3
+Dhanbad,Market Area,6,5,3.97,5,83.3
+Giridih,Civil Lines,6,5,3.95,5,83.3
+Hazaribagh,Kokar,6,5,4.17,5,83.3
+Hazaribagh,Sakchi,6,5,4.03,5,83.3
+Jamshedpur,MG Road,6,5,3.97,5,83.3
+Latehar,Main Road,6,5,4.2,5,83.3
+Ramgarh,Civil Lines,6,5,4.05,5,83.3
+Ramgarh,Station Road,6,5,4.22,5,83.3
+Ranchi,Bistupur,6,5,4.0,5,83.3
+Ranchi,MG Road,6,5,4.05,5,83.3
+Chatra,Market Area,7,5,4.23,5,71.4
+Deoghar,Upper Bazar,7,5,4.14,5,71.4
+Dumka,Harmu,7,5,4.23,5,71.4
+Giridih,Main Road,7,5,4.06,5,71.4
+Gumla,Civil Lines,7,5,4.09,5,71.4
+Khunti,Adityapur,7,5,4.29,5,71.4
+Latehar,Kokar,7,5,4.24,5,71.4
+Medininagar,Lower Bazar,7,5,4.3,5,71.4
+Dumka,Lower Bazar,8,5,4.32,5,62.5
+Hazaribagh,Main Road,8,5,4.3,5,62.5
+Khunti,Harmu,8,5,4.25,5,62.5
+Khunti,Kokar,8,5,4.41,5,62.5
+Khunti,MG Road,8,5,4.26,5,62.5
+Latehar,Upper Bazar,8,5,4.28,5,62.5
+Ramgarh,Bus Stand,8,5,4.35,5,62.5
+Bokaro,Sakchi,9,5,4.34,5,55.6
+Godda,Harmu,9,5,4.4,5,55.6
+Medininagar,Station Road,9,5,4.27,5,55.6
+Simdega,Bus Stand,9,5,4.42,5,55.6
+Dhanbad,Adityapur,4,4,4.0,4,100.0
+Dhanbad,Kanke,4,4,3.95,4,100.0
+Khunti,Sakchi,4,4,4.32,4,100.0
+Koderma,Kokar,4,4,3.98,4,100.0
+Pakur,Bus Stand,4,4,4.05,4,100.0
+Deoghar,Sakchi,5,4,4.18,4,80.0
+Dhanbad,Bus Stand,5,4,3.86,4,80.0
+Dhanbad,Sakchi,5,4,4.08,4,80.0
+Giridih,Adityapur,5,4,4.12,4,80.0
+Lohardaga,Sakchi,5,4,3.98,4,80.0
+Lohardaga,Station Road,5,4,3.9,4,80.0
+Medininagar,Adityapur,5,4,4.16,4,80.0
+Medininagar,Kanke,5,4,4.1,4,80.0
+Ranchi,Harmu,5,4,4.1,4,80.0
+Sahibganj,Bistupur,5,4,4.2,4,80.0
+Sahibganj,Civil Lines,5,4,4.16,4,80.0
+Simdega,Lower Bazar,5,4,4.02,4,80.0
+Deoghar,Civil Lines,6,4,4.3,4,66.7
+Deoghar,Kanke,6,4,4.07,4,66.7
+Deoghar,Kokar,6,4,4.25,4,66.7
+Dhanbad,Upper Bazar,6,4,4.27,4,66.7
+Gumla,Sakchi,6,4,4.18,4,66.7
+Latehar,Bistupur,6,4,4.05,4,66.7
+Lohardaga,Kanke,6,4,4.17,4,66.7
+Lohardaga,Main Road,6,4,4.2,4,66.7
+Ranchi,Kokar,6,4,4.15,4,66.7
+Ranchi,Sakchi,6,4,4.05,4,66.7
+Chatra,Kanke,7,4,4.27,4,57.1
+Dumka,Station Road,7,4,4.29,4,57.1
+Giridih,Sakchi,7,4,4.24,4,57.1
+Khunti,Kanke,7,4,4.34,4,57.1
+Koderma,Bistupur,7,4,4.34,4,57.1
+Koderma,Harmu,7,4,4.31,4,57.1
+Ranchi,Station Road,7,4,4.26,4,57.1
+Simdega,Sakchi,7,4,4.27,4,57.1
+Koderma,Market Area,8,4,4.34,4,50.0
+Medininagar,Market Area,8,4,4.39,4,50.0
+Ramgarh,Upper Bazar,8,4,4.34,4,50.0
+Ranchi,Adityapur,8,4,4.39,4,50.0
+Bokaro,Adityapur,10,4,4.46,4,40.0
+Bokaro,Main Road,10,4,4.38,4,40.0
+Chaibasa,Bistupur,3,3,4.1,3,100.0
+Chatra,Upper Bazar,3,3,3.83,3,100.0
+Godda,Main Road,3,3,3.9,3,100.0
+Godda,Station Road,3,3,4.2,3,100.0
+Medininagar,Main Road,3,3,3.87,3,100.0
+Medininagar,Sakchi,3,3,4.23,3,100.0
+Ramgarh,Market Area,3,3,4.13,3,100.0
+Ramgarh,Sakchi,3,3,4.13,3,100.0
+Ranchi,Kanke,3,3,4.03,3,100.0
+Simdega,Civil Lines,3,3,3.77,3,100.0
+Simdega,Kokar,3,3,3.97,3,100.0
+Bokaro,Kanke,4,3,4.32,3,75.0
+Bokaro,Kokar,4,3,3.98,3,75.0
+Bokaro,Station Road,4,3,3.95,3,75.0
+Deoghar,Lower Bazar,4,3,3.95,3,75.0
+Giridih,Market Area,4,3,4.3,3,75.0
+Godda,Civil Lines,4,3,4.05,3,75.0
+Godda,Kokar,4,3,4.32,3,75.0
+Gumla,Bistupur,4,3,4.22,3,75.0
+Gumla,Lower Bazar,4,3,4.22,3,75.0
+Jamshedpur,Adityapur,4,3,4.2,3,75.0
+Latehar,Adityapur,4,3,4.12,3,75.0
+Pakur,Kokar,4,3,4.0,3,75.0
+Pakur,Market Area,4,3,4.08,3,75.0
+Ranchi,Upper Bazar,4,3,4.28,3,75.0
+Sahibganj,MG Road,4,3,4.1,3,75.0
+Simdega,Kanke,4,3,3.98,3,75.0
+Bokaro,Civil Lines,5,3,4.1,3,60.0
+Bokaro,Market Area,5,3,4.38,3,60.0
+Chaibasa,Kanke,5,3,4.34,3,60.0
+Deoghar,Adityapur,5,3,4.32,3,60.0
+Deoghar,Harmu,5,3,4.34,3,60.0
+Dhanbad,Lower Bazar,5,3,4.18,3,60.0
+Dumka,Main Road,5,3,4.2,3,60.0
+Gumla,Adityapur,5,3,4.28,3,60.0
+Gumla,Kokar,5,3,4.22,3,60.0
+Gumla,Market Area,5,3,4.22,3,60.0
+Hazaribagh,Adityapur,5,3,4.26,3,60.0
+Jamshedpur,Bistupur,5,3,4.4,3,60.0
+Jamshedpur,Civil Lines,5,3,4.34,3,60.0
+Jamshedpur,Kanke,5,3,4.18,3,60.0
+Jamshedpur,Kokar,5,3,4.36,3,60.0
+Jamshedpur,Sakchi,5,3,4.32,3,60.0
+Pakur,Harmu,5,3,4.3,3,60.0
+Simdega,Adityapur,5,3,4.12,3,60.0
+Simdega,Market Area,5,3,4.26,3,60.0
+Deoghar,Bus Stand,6,3,4.35,3,50.0
+Giridih,MG Road,6,3,4.35,3,50.0
+Godda,Bus Stand,6,3,4.35,3,50.0
+Hazaribagh,Lower Bazar,6,3,4.28,3,50.0
+Jamshedpur,Harmu,6,3,4.2,3,50.0
+Khunti,Bistupur,6,3,4.45,3,50.0
+Khunti,Market Area,6,3,4.33,3,50.0
+Koderma,Main Road,6,3,4.43,3,50.0
+Lohardaga,Bus Stand,6,3,4.5,3,50.0
+Medininagar,Harmu,6,3,4.38,3,50.0
+Medininagar,Upper Bazar,6,3,4.23,3,50.0
+Pakur,MG Road,6,3,4.32,3,50.0
+Ranchi,Civil Lines,6,3,4.45,3,50.0
+Sahibganj,Kanke,6,3,4.37,3,50.0
+Chaibasa,Kokar,7,3,4.4,3,42.9
+Chatra,Station Road,7,3,4.53,3,42.9
+Dhanbad,Station Road,7,3,4.37,3,42.9
+Latehar,Bus Stand,7,3,4.39,3,42.9
+Lohardaga,Harmu,7,3,4.5,3,42.9
+Bokaro,Lower Bazar,2,2,4.0,2,100.0
+Dumka,Bus Stand,2,2,4.35,2,100.0
+Jamshedpur,Main Road,2,2,3.95,2,100.0
+Koderma,Station Road,2,2,3.95,2,100.0
+Ramgarh,MG Road,2,2,3.7,2,100.0
+Ranchi,Lower Bazar,2,2,4.0,2,100.0
+Sahibganj,Station Road,2,2,3.9,2,100.0
+Bokaro,MG Road,3,2,4.37,2,66.7
+Chaibasa,Harmu,3,2,4.1,2,66.7
+Chatra,Civil Lines,3,2,4.33,2,66.7
+Dhanbad,Bistupur,3,2,4.5,2,66.7
+Dumka,Adityapur,3,2,3.9,2,66.7
+Dumka,Bistupur,3,2,4.3,2,66.7
+Giridih,Bus Stand,3,2,4.07,2,66.7
+Godda,Kanke,3,2,4.0,2,66.7
+Gumla,Main Road,3,2,4.13,2,66.7
+Hazaribagh,Harmu,3,2,4.0,2,66.7
+Hazaribagh,Station Road,3,2,4.27,2,66.7
+Jamshedpur,Lower Bazar,3,2,4.23,2,66.7
+Jamshedpur,Market Area,3,2,4.2,2,66.7
+Jamshedpur,Upper Bazar,3,2,4.2,2,66.7
+Koderma,Civil Lines,3,2,4.17,2,66.7
+Lohardaga,Adityapur,3,2,4.3,2,66.7
+Lohardaga,Bistupur,3,2,4.0,2,66.7
+Lohardaga,Lower Bazar,3,2,3.97,2,66.7
+Ramgarh,Bistupur,3,2,4.43,2,66.7
+Ramgarh,Lower Bazar,3,2,4.3,2,66.7
+Sahibganj,Adityapur,3,2,4.5,2,66.7
+Simdega,Bistupur,3,2,4.07,2,66.7
+Bokaro,Bistupur,4,2,4.32,2,50.0
+Chatra,Bus Stand,4,2,4.32,2,50.0
+Chatra,Harmu,4,2,4.1,2,50.0
+Deoghar,Bistupur,4,2,4.4,2,50.0
+Dhanbad,Harmu,4,2,4.32,2,50.0
+Dhanbad,MG Road,4,2,4.45,2,50.0
+Giridih,Harmu,4,2,4.32,2,50.0
+Gumla,Upper Bazar,4,2,4.55,2,50.0
+Hazaribagh,Market Area,4,2,4.47,2,50.0
+Khunti,Civil Lines,4,2,4.28,2,50.0
+Koderma,MG Road,4,2,4.38,2,50.0
+Lohardaga,Kokar,4,2,4.47,2,50.0
+Medininagar,Kokar,4,2,4.15,2,50.0
+Pakur,Lower Bazar,4,2,4.58,2,50.0
+Ramgarh,Kanke,4,2,4.18,2,50.0
+Chaibasa,Lower Bazar,5,2,4.3,2,40.0
+Latehar,Harmu,5,2,4.34,2,40.0
+Ramgarh,Adityapur,5,2,4.44,2,40.0
+Simdega,Main Road,5,2,4.24,2,40.0
+Chaibasa,Upper Bazar,6,2,4.37,2,33.3
+Giridih,Kanke,6,2,4.52,2,33.3
+Giridih,Kokar,6,2,4.48,2,33.3
+Lohardaga,Upper Bazar,6,2,4.57,2,33.3
+Medininagar,Bus Stand,6,2,4.67,2,33.3
+Ranchi,Market Area,6,2,4.47,2,33.3
+Sahibganj,Harmu,6,2,4.53,2,33.3
+Sahibganj,Kokar,6,2,4.42,2,33.3
+Dhanbad,Main Road,7,2,4.49,2,28.6
+Sahibganj,Bus Stand,7,2,4.51,2,28.6
+Sahibganj,Upper Bazar,7,2,4.6,2,28.6
+Latehar,Civil Lines,9,2,4.59,2,22.2
+Chaibasa,Main Road,1,1,3.9,1,100.0
+Chatra,Lower Bazar,1,1,3.6,1,100.0
+Giridih,Upper Bazar,1,1,4.0,1,100.0
+Gumla,Kanke,1,1,3.7,1,100.0
+Khunti,Station Road,1,1,3.7,1,100.0
+Lohardaga,MG Road,1,1,3.5,1,100.0
+Sahibganj,Market Area,1,1,4.0,1,100.0
+Simdega,Upper Bazar,1,1,3.9,1,100.0
+Bokaro,Bus Stand,2,1,4.3,1,50.0
+Chaibasa,Bus Stand,2,1,4.25,1,50.0
+Dhanbad,Kokar,2,1,4.4,1,50.0
+Dumka,MG Road,2,1,4.2,1,50.0
+Giridih,Lower Bazar,2,1,4.3,1,50.0
+Godda,Lower Bazar,2,1,4.45,1,50.0
+Jamshedpur,Station Road,2,1,4.55,1,50.0
+Koderma,Adityapur,2,1,4.15,1,50.0
+Koderma,Bus Stand,2,1,4.25,1,50.0
+Koderma,Sakchi,2,1,4.2,1,50.0
+Latehar,Lower Bazar,2,1,4.25,1,50.0
+Ramgarh,Main Road,2,1,4.65,1,50.0
+Chaibasa,Sakchi,3,1,4.43,1,33.3
+Chaibasa,Station Road,3,1,4.57,1,33.3
+Chatra,Kokar,3,1,4.57,1,33.3
+Chatra,MG Road,3,1,4.63,1,33.3
+Godda,Upper Bazar,3,1,4.43,1,33.3
+Hazaribagh,Bus Stand,3,1,4.27,1,33.3
+Hazaribagh,Upper Bazar,3,1,4.5,1,33.3
+Lohardaga,Civil Lines,3,1,4.5,1,33.3
+Pakur,Bistupur,3,1,4.43,1,33.3
+Sahibganj,Lower Bazar,3,1,4.37,1,33.3
+Sahibganj,Main Road,3,1,4.33,1,33.3
+Simdega,MG Road,3,1,4.43,1,33.3
+Chatra,Main Road,4,1,4.7,1,25.0
+Gumla,Bus Stand,4,1,4.42,1,25.0
+Gumla,Station Road,4,1,4.4,1,25.0
+Khunti,Bus Stand,4,1,4.42,1,25.0
+Khunti,Lower Bazar,4,1,4.55,1,25.0
+Latehar,Kanke,4,1,4.58,1,25.0
+Ramgarh,Kokar,4,1,4.6,1,25.0
+Bokaro,Upper Bazar,5,1,4.64,1,20.0
+Chaibasa,Adityapur,5,1,4.6,1,20.0
+Ramgarh,Harmu,5,1,4.58,1,20.0
+Dhanbad,Civil Lines,6,1,4.63,1,16.7
+Sahibganj,Sakchi,6,1,4.6,1,16.7
+Ranchi,Bus Stand,7,1,4.66,1,14.3
+Chatra,Bistupur,3,0,4.6,0,0.0
+Giridih,Station Road,3,0,4.6,0,0.0
+Gumla,MG Road,4,0,4.62,0,0.0
+Hazaribagh,Bistupur,3,0,4.63,0,0.0
+Khunti,Main Road,3,0,4.8,0,0.0
+Latehar,MG Road,6,0,4.77,0,0.0
+Lohardaga,Market Area,2,0,4.75,0,0.0
+Medininagar,Bistupur,2,0,4.6,0,0.0
+Pakur,Kanke,1,0,4.7,0,0.0
+Pakur,Sakchi,3,0,4.73,0,0.0
+Ranchi,Main Road,3,0,4.8,0,0.0
+Simdega,Harmu,1,0,4.7,0,0.0
