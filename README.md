@@ -1,4 +1,4 @@
-# Jharkhand Google Maps Business Analysis
+# Google Maps Business Analysis
 
 ## Executive Summary
 
