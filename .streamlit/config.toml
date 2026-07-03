@@ -1,13 +1,14 @@
 [theme]
 primaryColor = "#0f9f84"
 backgroundColor = "#ffffff"
-secondaryBackgroundColor = "#f7f9fc"
-textColor = "#172033"
+secondaryBackgroundColor = "#f0f2f6"
+textColor = "#1f2937"
 font = "sans serif"
+
+[server]
+headless = true
+runOnSave = true
+maxUploadSize = 200
 
 [client]
 showErrorDetails = true
-toolbarMode = "viewer"
-
-[logger]
-level = "info"
